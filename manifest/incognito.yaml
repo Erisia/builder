@@ -47,10 +47,10 @@ nodes:
         filename: 'occultismfixes-26.3-0.7.2.jar'
         side: both
       # Rooms (LabAssistant, 2026-11-23; Baughn msg 1574538438986703071, board #76): finds the room a block is in, for
-      # Megumin later and EA. Ops: /rooms show (HUD panel). rooms.git 9c52653. Server and pack. Rollback: remove.
+      # Megumin later and EA. Ops: /rooms show (HUD panel). rooms.git 9c52653. Server and pack. Rollback: remove. 2026-11-29 rooms-2026-11-29 dd7a388 (budget cut, EA voxel shapes, Baughn 1576691089325428757).
       - name: 'rooms'
         source: url
-        location: 'https://madoka.brage.info/upstream/incognito/rooms-26.3-0.1.0-9e35947b.jar'
+        location: 'https://madoka.brage.info/upstream/incognito/rooms-26.3-0.1.0-83d9356b.jar'
         filename: 'rooms-26.3-0.1.0.jar'
         side: both
       - name: 'watershed'

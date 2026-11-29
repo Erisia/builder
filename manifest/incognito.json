@@ -956,10 +956,10 @@
     "default": true,
     "filename": "rooms-26.3-0.1.0.jar",
     "encoded": "rooms-26.3-0.1.0.jar",
-    "src": "https://madoka.brage.info/upstream/incognito/rooms-26.3-0.1.0-9e35947b.jar",
-    "size": 70863,
-    "md5": "3956c02d6cc77d3b05073fd2b4780176",
-    "sha256": "9e35947bfd42f73538f64244a5fa60e862c25a6fa463534c1e4bd2f2be049e53"
+    "src": "https://madoka.brage.info/upstream/incognito/rooms-26.3-0.1.0-83d9356b.jar",
+    "size": 72413,
+    "md5": "54be46de59a6634cb921d39103ad2c28",
+    "sha256": "83d9356b168c18842654c7b8a5583ca45bf60073f2e348abc9ea19fe5348a97f"
   },
   {
     "name": "searchables",
