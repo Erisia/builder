@@ -102,7 +102,7 @@ nodes:
       - name: code-defined-gui # required by Occultism 1.262.0 / Theurgy 1.120.1
         source: modrinth
         id: 'avIKBXHe'
-        file_id: '7JtiJ7yv'
+        file_id: 'bvTsPStL'
         side: both
       - name: collective
         source: modrinth
@@ -132,7 +132,7 @@ nodes:
       - name: curios
         source: modrinth
         id: 'vvuO3ImH'
-        file_id: 'JylBQj5n'
+        file_id: 'bSnCUKKF'
         side: both
       - name: customizable-player-models # Baughn 10-26 (board #37): ponytail models
         source: modrinth
@@ -187,7 +187,7 @@ nodes:
       - name: energized-power
         source: modrinth
         id: '6pku8gW1'
-        file_id: 'z4cYlDB6'
+        file_id: 'gs7iUtVv'
         side: both
       - name: ferrite-core
         source: modrinth
@@ -277,7 +277,7 @@ nodes:
       - name: lanterns-belong-on-walls
         source: modrinth
         id: 'lanterns-bow'
-        file_id: 'V8fPYwGE'
+        file_id: 'IV38FC11'
         side: both
       - name: libipn
         source: modrinth
@@ -399,7 +399,7 @@ nodes:
       - name: puzzles-lib
         source: modrinth
         id: 'QAGBst4M'
-        file_id: 'F9mIZLWF'
+        file_id: 'w6NLSsOT'
         side: both
       - name: rapid-leaf-decay
         source: modrinth
@@ -434,17 +434,17 @@ nodes:
       - name: sophisticated-backpacks
         source: modrinth
         id: 'TyCTlI4b'
-        file_id: '5XF9M3Vp'
+        file_id: '876hPUgq'
         side: both
       - name: sophisticated-core
         source: modrinth
         id: 'nmoqTijg'
-        file_id: 'bAA0Uo4S'
+        file_id: 'ujUKkne2'
         side: both
       - name: sophisticated-storage
         source: modrinth
         id: 'hMlaZH8f'
-        file_id: 'Anq9OITy'
+        file_id: 'CJtW97v4'
         side: both
       - name: spark
         source: modrinth
@@ -469,7 +469,7 @@ nodes:
       - name: supermartijn642s-core-lib
         source: modrinth
         id: 'rOUBggPv'
-        file_id: '9Mv2OwRF'
+        file_id: 'vAR7QKK7'
         side: both
       - name: tectonic
         source: modrinth
@@ -484,7 +484,7 @@ nodes:
       - name: theurgy
         source: modrinth
         id: 'uOVMgoil'
-        file_id: 'Yb6fza75'
+        file_id: 'F8FjOuCA'
         side: both
       - name: towns-and-towers
         source: modrinth

@@ -109,12 +109,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "codedefinedgui-26.3-neoforge-1.14.0.jar",
-    "encoded": "codedefinedgui-26.3-neoforge-1.14.0.jar",
-    "src": "https://cdn.modrinth.com/data/avIKBXHe/versions/7JtiJ7yv/codedefinedgui-26.3-neoforge-1.14.0.jar",
-    "size": 382591,
-    "md5": "8fed3629dcd00e72432d134885f3215c",
-    "sha256": "5ea654babd8858382c7dc45db7eb80ba9ebe0090ca5a7946bc8f02fe1862e159"
+    "filename": "codedefinedgui-26.3-neoforge-1.16.1.jar",
+    "encoded": "codedefinedgui-26.3-neoforge-1.16.1.jar",
+    "src": "https://cdn.modrinth.com/data/avIKBXHe/versions/bvTsPStL/codedefinedgui-26.3-neoforge-1.16.1.jar",
+    "size": 425644,
+    "md5": "6542a087a112d70107d1ed40ecabf2a9",
+    "sha256": "f0d04c1a3c2f555ac44aeb29176f1916b199e841bbd44a603a849796c0b66a03"
   },
   {
     "name": "collective",
@@ -187,12 +187,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "curios-neoforge-17.0.0+26.3.jar",
-    "encoded": "curios-neoforge-17.0.0%2B26.3.jar",
-    "src": "https://cdn.modrinth.com/data/vvuO3ImH/versions/JylBQj5n/curios-neoforge-17.0.0%2B26.3.jar",
-    "size": 430850,
-    "md5": "3feb0f249dd67408b0b4ecf9314a0b9d",
-    "sha256": "4d87e7004f5cfe8c1b260c76bf8c6651f26f2b5049fd10646102e567419c0828"
+    "filename": "curios-neoforge-17.0.2+26.3.jar",
+    "encoded": "curios-neoforge-17.0.2%2B26.3.jar",
+    "src": "https://cdn.modrinth.com/data/vvuO3ImH/versions/bSnCUKKF/curios-neoforge-17.0.2%2B26.3.jar",
+    "size": 431794,
+    "md5": "e27e0819547085aa1b255e5ba25b0d79",
+    "sha256": "fe3579152ce3d281fcb309132ef7145b1c5c59f4dd5ac72715d169c015a77f1f"
   },
   {
     "name": "custom-player-models",
@@ -330,12 +330,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "energizedpower-3.0.5+26.3.x-neoforge.jar",
-    "encoded": "energizedpower-3.0.5%2B26.3.x-neoforge.jar",
-    "src": "https://cdn.modrinth.com/data/6pku8gW1/versions/z4cYlDB6/energizedpower-3.0.5%2B26.3.x-neoforge.jar",
-    "size": 6319613,
-    "md5": "a3ed7194a0094ff4eb0e7824f723c219",
-    "sha256": "a22ef91506e2f560e407c107e760cf0756e4a291747d4b3bd0721222238e8559"
+    "filename": "energizedpower-3.0.11+26.3.x-neoforge.jar",
+    "encoded": "energizedpower-3.0.11%2B26.3.x-neoforge.jar",
+    "src": "https://cdn.modrinth.com/data/6pku8gW1/versions/gs7iUtVv/energizedpower-3.0.11%2B26.3.x-neoforge.jar",
+    "size": 6443838,
+    "md5": "7fa3520c3f47351f4d81b8d28cb948a0",
+    "sha256": "a7acd1e7b3f1a6913356be6e915ffcbb54505e06046f6c11966835dbcbe00106"
   },
   {
     "name": "ferrite-core",
@@ -551,12 +551,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "walllanterns-3.3.jar",
-    "encoded": "walllanterns-3.3.jar",
-    "src": "https://cdn.modrinth.com/data/V1CFwy2A/versions/V8fPYwGE/walllanterns-3.3.jar",
-    "size": 49292,
-    "md5": "ec2426b9e61a985041e4f68148e463d3",
-    "sha256": "2bd2ad2c1b900c41c9afc7982d33a3babdf07fbeb91c4d0b0cdfc7a7cd6b5eff"
+    "filename": "walllanterns-3.5.1.jar",
+    "encoded": "walllanterns-3.5.1.jar",
+    "src": "https://cdn.modrinth.com/data/V1CFwy2A/versions/IV38FC11/walllanterns-3.5.1.jar",
+    "size": 61553,
+    "md5": "a57050a87f490504d42f5739f49099d7",
+    "sha256": "b4acbf0764907e972c295415a594c53ed51d3452ea19e71984839d32f70bc591"
   },
   {
     "name": "libipn",
@@ -902,12 +902,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "puzzleslib-v26.3.17-mc26.3.x+neoforge.jar",
-    "encoded": "puzzleslib-v26.3.17-mc26.3.x%2Bneoforge.jar",
-    "src": "https://cdn.modrinth.com/data/QAGBst4M/versions/F9mIZLWF/puzzleslib-v26.3.17-mc26.3.x%2Bneoforge.jar",
-    "size": 1035752,
-    "md5": "99edca550516d0db8ffc6eb5158dc1dc",
-    "sha256": "ec5d2107373e72b6d8b382c53cf4fea837fb938ee55bf594ca8eb0594e3f8c0b"
+    "filename": "puzzleslib-v26.3.18-mc26.3.x+neoforge.jar",
+    "encoded": "puzzleslib-v26.3.18-mc26.3.x%2Bneoforge.jar",
+    "src": "https://cdn.modrinth.com/data/QAGBst4M/versions/w6NLSsOT/puzzleslib-v26.3.18-mc26.3.x%2Bneoforge.jar",
+    "size": 1037551,
+    "md5": "22210789f6a73933e7280c5d3c74b1e7",
+    "sha256": "594fcf403ff2ffd2488429522dce570277b418c3e038dbc753567154f79cd157"
   },
   {
     "name": "rapid-leaf-decay",
@@ -1006,12 +1006,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "sophisticatedbackpacks-26.3-3.26.18.2236.jar",
-    "encoded": "sophisticatedbackpacks-26.3-3.26.18.2236.jar",
-    "src": "https://cdn.modrinth.com/data/TyCTlI4b/versions/5XF9M3Vp/sophisticatedbackpacks-26.3-3.26.18.2236.jar",
-    "size": 1278824,
-    "md5": "84cee6a1496a3e27372addd22fc57f72",
-    "sha256": "2c6911728280dd2ea0532420d5c7030aa15b1186c4707e477336a7e6d35c798e"
+    "filename": "sophisticatedbackpacks-26.3-3.26.23.2266.jar",
+    "encoded": "sophisticatedbackpacks-26.3-3.26.23.2266.jar",
+    "src": "https://cdn.modrinth.com/data/TyCTlI4b/versions/876hPUgq/sophisticatedbackpacks-26.3-3.26.23.2266.jar",
+    "size": 1287149,
+    "md5": "9e9b694df3d6271bdae5f8b999ad7cde",
+    "sha256": "5038ab1218abf240fe9ee8ec8bc173dfa51764cc620bf6a49bfddcd8e6927422"
   },
   {
     "name": "sophisticated-core",
@@ -1019,12 +1019,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "sophisticatedcore-26.3-1.5.24.2448.jar",
-    "encoded": "sophisticatedcore-26.3-1.5.24.2448.jar",
-    "src": "https://cdn.modrinth.com/data/nmoqTijg/versions/bAA0Uo4S/sophisticatedcore-26.3-1.5.24.2448.jar",
-    "size": 1853645,
-    "md5": "8879e2bcfeb8a6e9ccab96398a80630e",
-    "sha256": "368628780298c7336f0624ec41fea207bef067cd961029922c56f5be828f7716"
+    "filename": "sophisticatedcore-26.3-1.5.43.2503.jar",
+    "encoded": "sophisticatedcore-26.3-1.5.43.2503.jar",
+    "src": "https://cdn.modrinth.com/data/nmoqTijg/versions/ujUKkne2/sophisticatedcore-26.3-1.5.43.2503.jar",
+    "size": 1877311,
+    "md5": "55bd0efd723591725a1887bdddb14391",
+    "sha256": "0f979d195b7b3677aae83d8c5b2d7ed7e6b19b1cc725abb84aad4bdef8715f0a"
   },
   {
     "name": "sophisticated-storage",
@@ -1032,12 +1032,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "sophisticatedstorage-26.3-1.5.128.2214.jar",
-    "encoded": "sophisticatedstorage-26.3-1.5.128.2214.jar",
-    "src": "https://cdn.modrinth.com/data/hMlaZH8f/versions/Anq9OITy/sophisticatedstorage-26.3-1.5.128.2214.jar",
-    "size": 1996351,
-    "md5": "01417d00b2711715b6fae6e027fd8d64",
-    "sha256": "e2742c1d4a8efd9574043634c4306fb5636cc38da36afad3a48c01847ca3c1fb"
+    "filename": "sophisticatedstorage-26.3-1.5.135.2247.jar",
+    "encoded": "sophisticatedstorage-26.3-1.5.135.2247.jar",
+    "src": "https://cdn.modrinth.com/data/hMlaZH8f/versions/CJtW97v4/sophisticatedstorage-26.3-1.5.135.2247.jar",
+    "size": 2170880,
+    "md5": "1c878f375f128d45ac21823b5f4ec079",
+    "sha256": "f4cd8ed0496e74fdf3be0c36bf91b13b49044062a612101659e2272645d54158"
   },
   {
     "name": "spark",
@@ -1123,12 +1123,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "supermartijn642corelib-1.1.26c-neoforge-mc26.3.jar",
-    "encoded": "supermartijn642corelib-1.1.26c-neoforge-mc26.3.jar",
-    "src": "https://cdn.modrinth.com/data/rOUBggPv/versions/9Mv2OwRF/supermartijn642corelib-1.1.26c-neoforge-mc26.3.jar",
-    "size": 622606,
-    "md5": "754914865da066145bb0b23be90aaf1d",
-    "sha256": "8f06f6e1149c334547a91c02babf7584d887a1aca5b60e136cf693f1b5601c81"
+    "filename": "supermartijn642corelib-1.1.26d-neoforge-mc26.3.jar",
+    "encoded": "supermartijn642corelib-1.1.26d-neoforge-mc26.3.jar",
+    "src": "https://cdn.modrinth.com/data/rOUBggPv/versions/vAR7QKK7/supermartijn642corelib-1.1.26d-neoforge-mc26.3.jar",
+    "size": 622637,
+    "md5": "e12211e0ec2c30141cd711171eed98b3",
+    "sha256": "a70fe2d83f3cf890640fb0a6402890d62e8d1b9b3b0d1c199b3bbad21ca71700"
   },
   {
     "name": "tectonic",
@@ -1162,12 +1162,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "theurgy-26.3-neoforge-1.120.1.jar",
-    "encoded": "theurgy-26.3-neoforge-1.120.1.jar",
-    "src": "https://cdn.modrinth.com/data/uOVMgoil/versions/Yb6fza75/theurgy-26.3-neoforge-1.120.1.jar",
-    "size": 8668154,
-    "md5": "3db936cfc493e9d81f4f82a88dfcd371",
-    "sha256": "e54cec07acdb92aa7ced8190c3c66836b4685112381f48b6a75ea7982289d434"
+    "filename": "theurgy-26.3-neoforge-1.122.0.jar",
+    "encoded": "theurgy-26.3-neoforge-1.122.0.jar",
+    "src": "https://cdn.modrinth.com/data/uOVMgoil/versions/F8FjOuCA/theurgy-26.3-neoforge-1.122.0.jar",
+    "size": 8677685,
+    "md5": "a9ff0377f980efb97d786887de0f41be",
+    "sha256": "ba85a46696ecec6e78472ea7fec72e938efa55d87ecb5427b45d646c91061994"
   },
   {
     "name": "towns-and-towers",
