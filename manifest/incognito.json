@@ -109,12 +109,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "codedefinedgui-26.3-neoforge-1.16.1.jar",
-    "encoded": "codedefinedgui-26.3-neoforge-1.16.1.jar",
-    "src": "https://cdn.modrinth.com/data/avIKBXHe/versions/bvTsPStL/codedefinedgui-26.3-neoforge-1.16.1.jar",
-    "size": 425644,
-    "md5": "6542a087a112d70107d1ed40ecabf2a9",
-    "sha256": "f0d04c1a3c2f555ac44aeb29176f1916b199e841bbd44a603a849796c0b66a03"
+    "filename": "codedefinedgui-26.3-neoforge-1.14.0.jar",
+    "encoded": "codedefinedgui-26.3-neoforge-1.14.0.jar",
+    "src": "https://cdn.modrinth.com/data/avIKBXHe/versions/7JtiJ7yv/codedefinedgui-26.3-neoforge-1.14.0.jar",
+    "size": 382591,
+    "md5": "8fed3629dcd00e72432d134885f3215c",
+    "sha256": "5ea654babd8858382c7dc45db7eb80ba9ebe0090ca5a7946bc8f02fe1862e159"
   },
   {
     "name": "collective",
@@ -1162,12 +1162,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "theurgy-26.3-neoforge-1.122.0.jar",
-    "encoded": "theurgy-26.3-neoforge-1.122.0.jar",
-    "src": "https://cdn.modrinth.com/data/uOVMgoil/versions/F8FjOuCA/theurgy-26.3-neoforge-1.122.0.jar",
-    "size": 8677685,
-    "md5": "a9ff0377f980efb97d786887de0f41be",
-    "sha256": "ba85a46696ecec6e78472ea7fec72e938efa55d87ecb5427b45d646c91061994"
+    "filename": "theurgy-26.3-neoforge-1.120.1.jar",
+    "encoded": "theurgy-26.3-neoforge-1.120.1.jar",
+    "src": "https://cdn.modrinth.com/data/uOVMgoil/versions/Yb6fza75/theurgy-26.3-neoforge-1.120.1.jar",
+    "size": 8668154,
+    "md5": "3db936cfc493e9d81f4f82a88dfcd371",
+    "sha256": "e54cec07acdb92aa7ced8190c3c66836b4685112381f48b6a75ea7982289d434"
   },
   {
     "name": "towns-and-towers",

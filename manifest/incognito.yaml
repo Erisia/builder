@@ -102,7 +102,7 @@ nodes:
       - name: code-defined-gui # required by Occultism 1.262.0 / Theurgy 1.120.1
         source: modrinth
         id: 'avIKBXHe'
-        file_id: 'bvTsPStL'
+        file_id: '7JtiJ7yv'
         side: both
       - name: collective
         source: modrinth
@@ -484,7 +484,7 @@ nodes:
       - name: theurgy
         source: modrinth
         id: 'uOVMgoil'
-        file_id: 'F8FjOuCA'
+        file_id: 'Yb6fza75'
         side: both
       - name: towns-and-towers
         source: modrinth
