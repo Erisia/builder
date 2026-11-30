@@ -46,6 +46,13 @@ nodes:
         location: 'https://madoka.brage.info/upstream/incognito/occultismfixes-26.3-0.7.2-a7e75fcc.jar'
         filename: 'occultismfixes-26.3-0.7.2.jar'
         side: both
+      # ebfixes (LabAssistant, 2026-11-30; Baughn 1576924736989167617): Effortless Building with a build mode left on, plain clicks
+      # act as vanilla, shapes by hold-and-drag. ebfixes.git 4fa8b26. Client only (no-op on the server). Rollback: remove.
+      - name: 'ebfixes'
+        source: url
+        location: 'https://madoka.brage.info/upstream/incognito/ebfixes-26.3-0.1.0-3e1de73e.jar'
+        filename: 'ebfixes-26.3-0.1.0.jar'
+        side: client
       # Rooms (LabAssistant, 2026-11-23; Baughn msg 1574538438986703071, board #76): finds the room a block is in, for
       # Megumin later and EA. Ops: /rooms show (HUD panel). rooms.git 9c52653. Server and pack. Rollback: remove. 2026-11-29 rooms-2026-11-29 dd7a388 (budget cut, EA voxel shapes, Baughn 1576691089325428757).
       - name: 'rooms'

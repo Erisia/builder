@@ -286,6 +286,19 @@
     "sha256": "5326a768202eaf595a762998a1fa4e2308cf953b04ccbbecada55676264b92a7"
   },
   {
+    "name": "ebfixes",
+    "title": "ebfixes",
+    "side": "client",
+    "required": true,
+    "default": true,
+    "filename": "ebfixes-26.3-0.1.0.jar",
+    "encoded": "ebfixes-26.3-0.1.0.jar",
+    "src": "https://madoka.brage.info/upstream/incognito/ebfixes-26.3-0.1.0-3e1de73e.jar",
+    "size": 19463,
+    "md5": "d03dd99f815a32df9fe7fcb8343a0d81",
+    "sha256": "3e1de73e912425b84132a05d41a04ab3646f5e53a1a89dd0f8b699f379f36d06"
+  },
+  {
     "name": "effortless-building",
     "title": "Effortless Building",
     "side": "both",
