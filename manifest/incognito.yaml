@@ -55,7 +55,7 @@ nodes:
         side: both
       - name: 'watershed'
         source: url
-        location: 'https://madoka.brage.info/upstream/incognito/watershed-26.3-0.0.1-e61dd1b6.jar'
+        location: 'https://madoka.brage.info/upstream/incognito/watershed-26.3-0.0.1-a459c419.jar'
         filename: 'watershed-26.3-0.0.1.jar'
         side: both
       - name: ae2
