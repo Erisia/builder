@@ -332,10 +332,10 @@
     "default": true,
     "filename": "eln-26.3-0.1.0-port.jar",
     "encoded": "eln-26.3-0.1.0-port.jar",
-    "src": "https://madoka.brage.info/upstream/incognito/eln-26.3-0.1.0-port-c20e610e.jar",
-    "size": 30528534,
-    "md5": "022225db3e945fdab5f77e46ed53461b",
-    "sha256": "c20e610ea75048e74c34a0e66cd1432755a68b5506e395040bd0e87ecbda7988"
+    "src": "https://madoka.brage.info/upstream/incognito/eln-26.3-0.1.0-port-b710993a.jar",
+    "size": 30587935,
+    "md5": "bd084f03fe855ef5647171c384006233",
+    "sha256": "b710993a143f9f55c3c4aff59ce9511bd00c0887923b83fd425d4e989007a891"
   },
   {
     "name": "energized-power",
