@@ -47,6 +47,8 @@
 	#Build voxel cables' connections from their stored joints (routing phase 3b); false: from the
 	#connection rules directly, as before (the joints are still recorded). A quick revert without a jar swap.
 	linksBuild = true
+	#Cables may rest on other cables and on pipes (Baughn 1578153086311202897, 2026-12-03).
+	cableRests = true
 
 [ambient]
 	#Ambient temperature (C) deep underground, before the gradient: surface temperatures (25 C per unit of
