@@ -54,10 +54,10 @@ nodes:
         filename: 'ebfixes-26.3-0.1.0.jar'
         side: client
       # Rooms (LabAssistant, 2026-11-23; Baughn msg 1574538438986703071, board #76): finds the room a block is in, for
-      # Megumin later and EA. Ops: /rooms show (HUD panel). rooms.git 9c52653. Server and pack. Rollback: remove. 2026-11-29 rooms-2026-11-29 dd7a388 (budget cut, EA voxel shapes, Baughn 1576691089325428757).
+      # Megumin later and EA. Ops: /rooms show (HUD panel). rooms.git 9c52653. Server and pack. Rollback: remove. 2026-11-29 rooms-2026-11-29 dd7a388 (budget cut, EA voxel shapes, Baughn 1576691089325428757). 2026-12-04 rooms-2026-11-29b bcf5608 (lattice roofs indoors, Baughn 1578467050098139321).
       - name: 'rooms'
         source: url
-        location: 'https://madoka.brage.info/upstream/incognito/rooms-26.3-0.1.0-83d9356b.jar'
+        location: 'https://madoka.brage.info/upstream/incognito/rooms-26.3-0.1.0-2b38a794.jar'
         filename: 'rooms-26.3-0.1.0.jar'
         side: both
       - name: 'watershed'
