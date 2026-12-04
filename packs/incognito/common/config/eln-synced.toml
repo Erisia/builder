@@ -49,6 +49,8 @@
 	linksBuild = true
 	#Cables may rest on other cables and on pipes (Baughn 1578153086311202897, 2026-12-03).
 	cableRests = true
+	#Cost per voxel of a route resting on a cable or pipe (air is 1.4); default 1.3 (queue #139).
+	cableRestCost = 1.3
 
 [ambient]
 	#Ambient temperature (C) deep underground, before the gradient: surface temperatures (25 C per unit of
