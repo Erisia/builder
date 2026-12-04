@@ -65,6 +65,13 @@ nodes:
         location: 'https://madoka.brage.info/upstream/incognito/watershed-26.3-0.0.1-a459c419.jar'
         filename: 'watershed-26.3-0.0.1.jar'
         side: both
+      # jrddunbr's train mod (github.com/jrddunbr/trainmod, MIT; Baughn 1578495837133082725, 2026-12-04): auto-updated from
+      # GitHub releases by ErisiAgent's tools/trainmod-update.sh; mirrored jar. Needs NeoForge >= 26.3.0.115. Rollback: previous jar, or remove.
+      - name: 'trainmod'
+        source: url
+        location: 'https://madoka.brage.info/upstream/incognito/trainmod-0.7.2-b62e69cd.jar'
+        filename: 'trainmod.jar'
+        side: both
       - name: ae2
         source: modrinth
         id: 'XxWD5pD3'
