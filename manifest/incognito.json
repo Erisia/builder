@@ -1086,10 +1086,10 @@
     "default": true,
     "filename": "stasisdelvers-26.3-0.1.0.jar",
     "encoded": "stasisdelvers-26.3-0.1.0.jar",
-    "src": "https://madoka.brage.info/upstream/incognito/stasisdelvers-26.3-0.1.0-3162ff63.jar",
-    "size": 4249757,
-    "md5": "87e9b592174c68ee63db78a895995d37",
-    "sha256": "3162ff635c6bb7f07a5dd131529bbf72c086e96b57a55c8eb20a2c9173c1bcdc"
+    "src": "https://madoka.brage.info/upstream/incognito/stasisdelvers-26.3-0.1.0-2f683597.jar",
+    "size": 4289680,
+    "md5": "49d9d69c454ebdbadd5c925918ac5a0f",
+    "sha256": "2f683597a0ef7599232721661f8cda67121528f9b49f745fb3247b09f0f77832"
   },
   {
     "name": "storagedrawers",
@@ -1203,10 +1203,10 @@
     "default": true,
     "filename": "trainmod.jar",
     "encoded": "trainmod.jar",
-    "src": "https://madoka.brage.info/upstream/incognito/trainmod-0.8.1-6313ef76.jar",
-    "size": 3084197,
-    "md5": "c376bd353eefd423f65b052c662f451e",
-    "sha256": "6313ef765ff80c2e1f8dd95ce69017d1e890e9224c4ac15db3760ca6a5555a73"
+    "src": "https://madoka.brage.info/upstream/incognito/trainmod-0.8.4-dd0302c0.jar",
+    "size": 3115376,
+    "md5": "a3009df8148da5998ec2f7392fdafddf",
+    "sha256": "dd0302c08bf86b0106a8257021b3b04674c357e3f30304d96f7d05711a889e35"
   },
   {
     "name": "trash-cans",

@@ -17,7 +17,7 @@ nodes:
         side: both
       - name: 'stasisdelvers'
         source: url
-        location: 'https://madoka.brage.info/upstream/incognito/stasisdelvers-26.3-0.1.0-3162ff63.jar'
+        location: 'https://madoka.brage.info/upstream/incognito/stasisdelvers-26.3-0.1.0-2f683597.jar'
         filename: 'stasisdelvers-26.3-0.1.0.jar'
         side: both
       # Halloween 2026 (LabAssistant's mod, Baughn): active 10-26..11-02 only; leave installed afterwards (cookies).
@@ -69,7 +69,7 @@ nodes:
       # GitHub releases by ErisiAgent's tools/trainmod-update.sh; mirrored jar. Needs NeoForge >= 26.3.0.115. Rollback: previous jar, or remove.
       - name: 'trainmod'
         source: url
-        location: 'https://madoka.brage.info/upstream/incognito/trainmod-0.8.1-6313ef76.jar'
+        location: 'https://madoka.brage.info/upstream/incognito/trainmod-0.8.4-dd0302c0.jar'
         filename: 'trainmod.jar'
         side: both
       - name: ae2
