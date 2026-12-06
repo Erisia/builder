@@ -1,0 +1,6 @@
+# trainmod CTC web dispatch panel (trainmod >= 0.8.1). It has no login, so it listens on localhost only
+# (Baughn 1579084227922759782, option B; default "lan" would bind every private IPv4 incl. LAN and WireGuard).
+# Use "lan", "localhost", or a private IPv4 address assigned to this host.
+ip = "localhost"
+# Comment out or remove the port line for a random five-digit localhost port.
+port = 9343
