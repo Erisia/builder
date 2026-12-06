@@ -332,10 +332,10 @@
     "default": true,
     "filename": "eln-26.3-0.1.0-port.jar",
     "encoded": "eln-26.3-0.1.0-port.jar",
-    "src": "https://madoka.brage.info/upstream/incognito/eln-26.3-0.1.0-port-c01e0e58.jar",
-    "size": 30971422,
-    "md5": "c3266244aaf59b70deea4b1fc0ef23b0",
-    "sha256": "c01e0e58969bac360c0bd6ec33f42ba1ddea2dec5639152da8fb3e4a436f5daf"
+    "src": "https://madoka.brage.info/upstream/incognito/eln-26.3-0.1.0-port-a4fe3d0f.jar",
+    "size": 30972681,
+    "md5": "bddc0c31a5f5c3a66a6b9b863445fb8d",
+    "sha256": "a4fe3d0f46bc32575c023da183b42c6690875b7ae07441c61d76d4d96ff05d8a"
   },
   {
     "name": "energized-power",
@@ -1086,10 +1086,10 @@
     "default": true,
     "filename": "stasisdelvers-26.3-0.1.0.jar",
     "encoded": "stasisdelvers-26.3-0.1.0.jar",
-    "src": "https://madoka.brage.info/upstream/incognito/stasisdelvers-26.3-0.1.0-378d67d4.jar",
-    "size": 4246835,
-    "md5": "f5f600afff1d05a9df44b0050f79b3ac",
-    "sha256": "378d67d4a5057ab39f993af501afcef994f225e89c39810c0d91ef3d8788fd9e"
+    "src": "https://madoka.brage.info/upstream/incognito/stasisdelvers-26.3-0.1.0-3162ff63.jar",
+    "size": 4249757,
+    "md5": "87e9b592174c68ee63db78a895995d37",
+    "sha256": "3162ff635c6bb7f07a5dd131529bbf72c086e96b57a55c8eb20a2c9173c1bcdc"
   },
   {
     "name": "storagedrawers",
