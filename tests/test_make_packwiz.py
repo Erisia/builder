@@ -7,13 +7,12 @@ import importlib.util
 import json
 import sys
 import tempfile
+import tomllib
 import unittest
 import zipfile
 from pathlib import Path
 from types import ModuleType
 from typing import Any
-
-import tomllib
 
 ROOT = Path(__file__).resolve().parents[1]
 
