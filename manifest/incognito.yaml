@@ -40,11 +40,11 @@ nodes:
         filename: 'obelisk-26.3-0.1.0.jar'
         side: both
       # Occultism Fixes (LabAgent, 2026-11-02; Nero + Baughn OK msg 1566604836143759531): storage screen mouse buttons,
-      # no deleted/thrown stacks. 0.3.0 (11-03, Baughn 1567154286784151563): battlefield loot crash + JEI NPE. Server and pack. 0.4.0 (11-08, Nero 1568778523274117291): Fire Wings glide. 0.5.0 (11-08, Nero todos #286/#296): flame wings visuals + Backpacks tool-swap fix. 0.5.1 (11-11): sacrifice diagnostic; 0.5.2: Fairy's Blessing share credited to the player (sacrifices count); 0.6.1 (11-12, nero #389): Shub 'Minis' tablet toggle + indirect-magic death messages; 0.6.2 (11-13, nero todo 437): extractor looks up the inventory below before each insert (drawers); 0.6.3 (11-14, todo 463): Integrated Tunnels world exporter skips items with no dispense behaviour instead of crashing; 0.6.4 (11-15, todo 467): Sophisticated cooking upgrades honour per-stack fuel remainders; 0.7.0 (11-25, nero todo 583): Familiar Tablet redesign + Plain first jump (9b51c84); 0.7.1 (11-25, nero): buff descriptions on effect names, wrapping Active strip (e1a6255); 0.7.2 (11-27, nero 1575934272341287085, todo 621): empty-hand click on an empty Sacrificial Bowl no longer throws (f7263ee); 0.7.3 (12-03, Baughn 1578029427999252511): crushers give occultism:copper_dust, tooltip "Crushed by Ea-Nasir" (174584b); 0.7.4 (12-07, nero 1579247174594723852): Ability switch also stops placed/glove/armour familiars (a5b322c). Drop once Occultism fixes it upstream.
+      # no deleted/thrown stacks. 0.3.0 (11-03, Baughn 1567154286784151563): battlefield loot crash + JEI NPE. Server and pack. 0.4.0 (11-08, Nero 1568778523274117291): Fire Wings glide. 0.5.0 (11-08, Nero todos #286/#296): flame wings visuals + Backpacks tool-swap fix. 0.5.1 (11-11): sacrifice diagnostic; 0.5.2: Fairy's Blessing share credited to the player (sacrifices count); 0.6.1 (11-12, nero #389): Shub 'Minis' tablet toggle + indirect-magic death messages; 0.6.2 (11-13, nero todo 437): extractor looks up the inventory below before each insert (drawers); 0.6.3 (11-14, todo 463): Integrated Tunnels world exporter skips items with no dispense behaviour instead of crashing; 0.6.4 (11-15, todo 467): Sophisticated cooking upgrades honour per-stack fuel remainders; 0.7.0 (11-25, nero todo 583): Familiar Tablet redesign + Plain first jump (9b51c84); 0.7.1 (11-25, nero): buff descriptions on effect names, wrapping Active strip (e1a6255); 0.7.2 (11-27, nero 1575934272341287085, todo 621): empty-hand click on an empty Sacrificial Bowl no longer throws (f7263ee); 0.7.3 (12-03, Baughn 1578029427999252511): crushers give occultism:copper_dust, tooltip "Crushed by Ea-Nasir" (174584b); 0.7.4 (12-07, nero 1579247174594723852): Ability switch also stops placed/glove/armour familiars (a5b322c); 0.8.0/0.8.1 (12-11, Baughn "update Occultism"): for Occultism 1.271, adds polished->smooth otherstone/otherrock aliases, drops the battlefield-loot/JEI fixes now upstream; 0.8.1 battlefield idles instead of crashing when its mob cannot exist (Peaceful) (e8af876). Drop once Occultism fixes it upstream.
       - name: 'occultismfixes'
         source: url
-        location: 'https://madoka.brage.info/upstream/incognito/occultismfixes-26.3-0.7.4-a9ba10db.jar'
-        filename: 'occultismfixes-26.3-0.7.4.jar'
+        location: 'https://madoka.brage.info/upstream/incognito/occultismfixes-26.3-0.8.1-f2d74129.jar'
+        filename: 'occultismfixes-26.3-0.8.1.jar'
         side: both
       # ebfixes (LabAssistant, 2026-11-30; Baughn 1576924736989167617): Effortless Building with a build mode left on, plain clicks
       # act as vanilla, shapes by hold-and-drag. ebfixes.git 4fa8b26. Client only (no-op on the server). Rollback: remove.
@@ -113,10 +113,10 @@ nodes:
         file_id: 'kV095inH'
         side: both
       # Library for Pumpkillager's Quest.
-      - name: code-defined-gui # required by Occultism 1.262.0 / Theurgy 1.120.1
+      - name: code-defined-gui # required by Occultism 1.271.0 (>=1.15) / Theurgy 1.120.1
         source: modrinth
         id: 'avIKBXHe'
-        file_id: '7JtiJ7yv'
+        file_id: 'bvTsPStL'
         side: both
       - name: collective
         source: modrinth
@@ -275,7 +275,7 @@ nodes:
       - name: jei
         source: modrinth
         id: 'u6dRKJwZ'
-        file_id: '3B1tTT57'
+        file_id: 'VwCkSfKi'
         side: both
       # Ore charts in JEI (Baughn 2026-10-24); world-gen data from RegionScanner, shipped as client config/world-gen.json.
       - name: just-enough-resources
@@ -366,7 +366,7 @@ nodes:
       - name: mezzconfig
         source: modrinth
         id: '7tEfOcA7'
-        file_id: 'WFeT02Wv'
+        file_id: 'bmeYNg4m'
         side: both
       - name: modonomicon
         source: modrinth
@@ -386,7 +386,7 @@ nodes:
       - name: occultism
         source: modrinth
         id: 'sbJh4AZw'
-        file_id: 'WrFSpta0'
+        file_id: 'hb09LUce'
         side: both
       - name: open-parties-and-claims
         source: modrinth
@@ -548,7 +548,7 @@ nodes:
       - name: mezzconfiggui
         source: modrinth
         id: 'BOHUKqOz'
-        file_id: 's4avfo8V'
+        file_id: 'CtflwGq2'
         side: both
   - id: resolver
     kind: ModResolver

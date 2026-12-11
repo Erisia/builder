@@ -109,12 +109,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "codedefinedgui-26.3-neoforge-1.14.0.jar",
-    "encoded": "codedefinedgui-26.3-neoforge-1.14.0.jar",
-    "src": "https://cdn.modrinth.com/data/avIKBXHe/versions/7JtiJ7yv/codedefinedgui-26.3-neoforge-1.14.0.jar",
-    "size": 382591,
-    "md5": "8fed3629dcd00e72432d134885f3215c",
-    "sha256": "5ea654babd8858382c7dc45db7eb80ba9ebe0090ca5a7946bc8f02fe1862e159"
+    "filename": "codedefinedgui-26.3-neoforge-1.16.1.jar",
+    "encoded": "codedefinedgui-26.3-neoforge-1.16.1.jar",
+    "src": "https://cdn.modrinth.com/data/avIKBXHe/versions/bvTsPStL/codedefinedgui-26.3-neoforge-1.16.1.jar",
+    "size": 425644,
+    "md5": "6542a087a112d70107d1ed40ecabf2a9",
+    "sha256": "f0d04c1a3c2f555ac44aeb29176f1916b199e841bbd44a603a849796c0b66a03"
   },
   {
     "name": "collective",
@@ -525,12 +525,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "jei-26.3-neoforge-31.12.0.65.jar",
-    "encoded": "jei-26.3-neoforge-31.12.0.65.jar",
-    "src": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/3B1tTT57/jei-26.3-neoforge-31.12.0.65.jar",
-    "size": 2397742,
-    "md5": "8deec49cebd570953bac5cbf75425c9c",
-    "sha256": "b219194ffa3a62854d083c896122ea3d4d4c0a8d6e186d412b54afe942c1fe57"
+    "filename": "jei-26.3-neoforge-31.18.0.118.jar",
+    "encoded": "jei-26.3-neoforge-31.18.0.118.jar",
+    "src": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/VwCkSfKi/jei-26.3-neoforge-31.18.0.118.jar",
+    "size": 7097820,
+    "md5": "cc343d810ecb325af563c52e6805f664",
+    "sha256": "9b488a40d1b8705ffc293e831d07e8e161fa61767be5a4127c6399c019ddc660"
   },
   {
     "name": "just-enough-resources-jer",
@@ -759,12 +759,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "mezz_config-26.3-neoforge-0.6.8-standalone.jar",
-    "encoded": "mezz_config-26.3-neoforge-0.6.8-standalone.jar",
-    "src": "https://cdn.modrinth.com/data/7tEfOcA7/versions/WFeT02Wv/mezz_config-26.3-neoforge-0.6.8-standalone.jar",
-    "size": 327189,
-    "md5": "8f7035770d57c053662b88ebf7bf590b",
-    "sha256": "74410f7fd83183ad35618620898a73736129685e5ee5627c6ebadb33ae752103"
+    "filename": "mezz_config-26.3-neoforge-0.6.11-standalone.jar",
+    "encoded": "mezz_config-26.3-neoforge-0.6.11-standalone.jar",
+    "src": "https://cdn.modrinth.com/data/7tEfOcA7/versions/bmeYNg4m/mezz_config-26.3-neoforge-0.6.11-standalone.jar",
+    "size": 346841,
+    "md5": "9fa42a7646d26ac7f1cb01bbc568282e",
+    "sha256": "e3b961775b6bb7223255410d1de4ca99ab0527fde27cf8f7fd95cc97efdfee3a"
   },
   {
     "name": "mezzconfiggui",
@@ -772,12 +772,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "mezz_config_gui-26.3-neoforge-mc26.3-0.5.11.jar",
-    "encoded": "mezz_config_gui-26.3-neoforge-mc26.3-0.5.11.jar",
-    "src": "https://cdn.modrinth.com/data/BOHUKqOz/versions/s4avfo8V/mezz_config_gui-26.3-neoforge-mc26.3-0.5.11.jar",
-    "size": 759489,
-    "md5": "5f5be88bd490cfeb1d7341fbbd6082cb",
-    "sha256": "68f7e7b6dcfb2205e8c58473dfbef5a490b455244c16373aaa06664f2905fd80"
+    "filename": "mezz_config_gui-26.3-neoforge-mc26.3-0.6.6.jar",
+    "encoded": "mezz_config_gui-26.3-neoforge-mc26.3-0.6.6.jar",
+    "src": "https://cdn.modrinth.com/data/BOHUKqOz/versions/CtflwGq2/mezz_config_gui-26.3-neoforge-mc26.3-0.6.6.jar",
+    "size": 860419,
+    "md5": "ecb6f8359db7daf0fd4ea2a1a153f680",
+    "sha256": "a59e355a832bb91974339f242bca42ec4340d50b9d3e0e4a414b9912da979f45"
   },
   {
     "name": "modonomicon",
@@ -837,12 +837,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "occultism-26.3-neoforge-1.262.0.jar",
-    "encoded": "occultism-26.3-neoforge-1.262.0.jar",
-    "src": "https://cdn.modrinth.com/data/sbJh4AZw/versions/WrFSpta0/occultism-26.3-neoforge-1.262.0.jar",
-    "size": 10347699,
-    "md5": "98dd217c1b5d62d90f03318368f68d91",
-    "sha256": "8dcc88604df6144a5bfd984cc4b75b9ef2061403fb25e141f54f4e9df637af2f"
+    "filename": "occultism-26.3-neoforge-1.271.0.jar",
+    "encoded": "occultism-26.3-neoforge-1.271.0.jar",
+    "src": "https://cdn.modrinth.com/data/sbJh4AZw/versions/hb09LUce/occultism-26.3-neoforge-1.271.0.jar",
+    "size": 10429857,
+    "md5": "eb532e616564a989a4e8e8f8837ed421",
+    "sha256": "cc84ca2e96d7bb5de7ae34a689c965e2b0229c7a5dff8dce689009470bbc07e1"
   },
   {
     "name": "occultismfixes",
@@ -850,12 +850,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "occultismfixes-26.3-0.7.4.jar",
-    "encoded": "occultismfixes-26.3-0.7.4.jar",
-    "src": "https://madoka.brage.info/upstream/incognito/occultismfixes-26.3-0.7.4-a9ba10db.jar",
-    "size": 93213,
-    "md5": "4be014b846583e12a970dcf78402fd44",
-    "sha256": "a9ba10db89e4ad2b8372bf12ae3d607564ccfe8b9bf3c458aff6bf866cce7085"
+    "filename": "occultismfixes-26.3-0.8.1.jar",
+    "encoded": "occultismfixes-26.3-0.8.1.jar",
+    "src": "https://madoka.brage.info/upstream/incognito/occultismfixes-26.3-0.8.1-f2d74129.jar",
+    "size": 94613,
+    "md5": "af8b97b97bc03bac1d93e467de8db5b7",
+    "sha256": "f2d741290f824ac6d75f0253fc60e62b547caa287d382d9c6f544aaefd5f6951"
   },
   {
     "name": "open-parties-and-claims",
