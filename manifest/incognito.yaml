@@ -69,7 +69,7 @@ nodes:
       # GitHub releases by ErisiAgent's tools/trainmod-update.sh; mirrored jar. Needs NeoForge >= 26.3.0.115. Rollback: previous jar, or remove.
       - name: 'trainmod'
         source: url
-        location: 'https://madoka.brage.info/upstream/incognito/trainmod-0.8.8-acdcebfb.jar'
+        location: 'https://madoka.brage.info/upstream/incognito/trainmod-0.8.9-36d0d4d0.jar'
         filename: 'trainmod.jar'
         side: both
       - name: ae2
