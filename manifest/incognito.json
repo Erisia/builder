@@ -850,12 +850,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "occultismfixes-26.3-0.8.2.jar",
-    "encoded": "occultismfixes-26.3-0.8.2.jar",
-    "src": "https://madoka.brage.info/upstream/incognito/occultismfixes-26.3-0.8.2-7f46f929.jar",
-    "size": 96788,
-    "md5": "b00aa7c6c44fdf87bdedec63a5625466",
-    "sha256": "7f46f929f581306717a67fafe315d96d322d2bfd5050d467464d5f3129e0ae1d"
+    "filename": "occultismfixes-26.3-0.8.3.jar",
+    "encoded": "occultismfixes-26.3-0.8.3.jar",
+    "src": "https://madoka.brage.info/upstream/incognito/occultismfixes-26.3-0.8.3-24d005e2.jar",
+    "size": 100773,
+    "md5": "fc9f1ba63d2f62910c65eae43cf6505d",
+    "sha256": "24d005e2287f94804087b7f45fc0789a7bed8ac162a20c06781ec0e6cbee37c7"
   },
   {
     "name": "open-parties-and-claims",
