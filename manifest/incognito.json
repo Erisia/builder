@@ -748,10 +748,10 @@
     "default": true,
     "filename": "megumin-26.3-0.1.0.jar",
     "encoded": "megumin-26.3-0.1.0.jar",
-    "src": "https://madoka.brage.info/upstream/incognito/megumin-26.3-0.1.0-de2d9a50.jar",
-    "size": 430440,
-    "md5": "d696d1e5bb137f67dbdff2296ce43963",
-    "sha256": "de2d9a50b9221fa310c1175176b6d1dfeaa10ddf8867767c20615935fab19d98"
+    "src": "https://madoka.brage.info/upstream/incognito/megumin-26.3-0.1.0-0acb4f82.jar",
+    "size": 465378,
+    "md5": "c4a633199be028584c7a796604d5dfa7",
+    "sha256": "0acb4f8209363c3622a841ca026306466f0a563ed567b1a64b4919f4d2901134"
   },
   {
     "name": "mezzconfig",
