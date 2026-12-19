@@ -1086,10 +1086,10 @@
     "default": true,
     "filename": "stasisdelvers-26.3-0.1.0.jar",
     "encoded": "stasisdelvers-26.3-0.1.0.jar",
-    "src": "https://madoka.brage.info/upstream/incognito/stasisdelvers-26.3-0.1.0-10b514ec.jar",
-    "size": 4688753,
-    "md5": "33f6ae3ca9076cf180304935acf0c440",
-    "sha256": "10b514ecb798702e3a1718af46f6b76dffbc7c1fab1be93f3e9e2c0b2b5e3130"
+    "src": "https://madoka.brage.info/upstream/incognito/stasisdelvers-26.3-0.1.0-30e59915.jar",
+    "size": 4690440,
+    "md5": "890c7fd14bef4d9487a0318df33c66d2",
+    "sha256": "30e59915f82b10dcfb5192a57eb742e7867022c45b781f67149bf647aadf68c5"
   },
   {
     "name": "storagedrawers",
