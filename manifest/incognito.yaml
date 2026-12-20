@@ -95,7 +95,7 @@ nodes:
       - name: balm
         source: modrinth
         id: 'MBAkmtvl'
-        file_id: 'QcBcRJZb'
+        file_id: '7DRZpQu0'
         side: both
       - name: bluemap
         source: modrinth
@@ -413,7 +413,7 @@ nodes:
       - name: puzzles-lib
         source: modrinth
         id: 'QAGBst4M'
-        file_id: 'w6NLSsOT'
+        file_id: 'CgGKiu2a'
         side: both
       - name: rapid-leaf-decay
         source: modrinth
@@ -448,17 +448,17 @@ nodes:
       - name: sophisticated-backpacks
         source: modrinth
         id: 'TyCTlI4b'
-        file_id: '876hPUgq'
+        file_id: 'Hcv9im6q'
         side: both
       - name: sophisticated-core
         source: modrinth
         id: 'nmoqTijg'
-        file_id: 'ujUKkne2'
+        file_id: 'FZLZkBSW'
         side: both
       - name: sophisticated-storage
         source: modrinth
         id: 'hMlaZH8f'
-        file_id: 'CJtW97v4'
+        file_id: 'Eaqj37Ld'
         side: both
       - name: spark
         source: modrinth
@@ -483,7 +483,7 @@ nodes:
       - name: supermartijn642s-core-lib
         source: modrinth
         id: 'rOUBggPv'
-        file_id: 'vAR7QKK7'
+        file_id: 'Ctmo7lDm'
         side: both
       - name: tectonic
         source: modrinth
@@ -508,7 +508,7 @@ nodes:
       - name: trash-cans
         source: modrinth
         id: '4QrnfueM'
-        file_id: 'yiqBCJrl'
+        file_id: 'ZfVysfep'
         side: both
       - name: veinminer
         source: modrinth
@@ -523,7 +523,7 @@ nodes:
       - name: waystones
         source: modrinth
         id: 'LOpKHB2A'
-        file_id: 'LJsZudo0'
+        file_id: 'D1XOenHL'
         side: both
       - name: wireless-chargers
         source: modrinth

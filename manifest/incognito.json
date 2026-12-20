@@ -57,12 +57,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "balm-neoforge-26.3-26.3.0.3.jar",
-    "encoded": "balm-neoforge-26.3-26.3.0.3.jar",
-    "src": "https://cdn.modrinth.com/data/MBAkmtvl/versions/QcBcRJZb/balm-neoforge-26.3-26.3.0.3.jar",
-    "size": 1188379,
-    "md5": "74116b2f8b36c1233717c768051a3136",
-    "sha256": "8b06a2361c76f1f6b1d2779c39a03fd9bd7c565f91747d0ad235644ec7416c7b"
+    "filename": "balm-neoforge-26.3-26.3.0.4.jar",
+    "encoded": "balm-neoforge-26.3-26.3.0.4.jar",
+    "src": "https://cdn.modrinth.com/data/MBAkmtvl/versions/7DRZpQu0/balm-neoforge-26.3-26.3.0.4.jar",
+    "size": 1191270,
+    "md5": "2ae0649877b6d3dc3fa7349ac06001b7",
+    "sha256": "25ddb7c650746380bd7f76eb6b04afe9e144d4d7c0f7e53756e2874c25daf5b0"
   },
   {
     "name": "bluemap",
@@ -915,12 +915,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "puzzleslib-v26.3.18-mc26.3.x+neoforge.jar",
-    "encoded": "puzzleslib-v26.3.18-mc26.3.x%2Bneoforge.jar",
-    "src": "https://cdn.modrinth.com/data/QAGBst4M/versions/w6NLSsOT/puzzleslib-v26.3.18-mc26.3.x%2Bneoforge.jar",
-    "size": 1037551,
-    "md5": "22210789f6a73933e7280c5d3c74b1e7",
-    "sha256": "594fcf403ff2ffd2488429522dce570277b418c3e038dbc753567154f79cd157"
+    "filename": "puzzleslib-v26.3.19-mc26.3.x+neoforge.jar",
+    "encoded": "puzzleslib-v26.3.19-mc26.3.x%2Bneoforge.jar",
+    "src": "https://cdn.modrinth.com/data/QAGBst4M/versions/CgGKiu2a/puzzleslib-v26.3.19-mc26.3.x%2Bneoforge.jar",
+    "size": 1040294,
+    "md5": "6d887679d6e797323a48d8bc90bdf238",
+    "sha256": "cb1925507a7f5d3b6620f96ef8f239acae4c46dddf29d62b24488afd36c33903"
   },
   {
     "name": "rapid-leaf-decay",
@@ -1019,12 +1019,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "sophisticatedbackpacks-26.3-3.26.23.2266.jar",
-    "encoded": "sophisticatedbackpacks-26.3-3.26.23.2266.jar",
-    "src": "https://cdn.modrinth.com/data/TyCTlI4b/versions/876hPUgq/sophisticatedbackpacks-26.3-3.26.23.2266.jar",
-    "size": 1287149,
-    "md5": "9e9b694df3d6271bdae5f8b999ad7cde",
-    "sha256": "5038ab1218abf240fe9ee8ec8bc173dfa51764cc620bf6a49bfddcd8e6927422"
+    "filename": "sophisticatedbackpacks-26.3-3.26.29.2294.jar",
+    "encoded": "sophisticatedbackpacks-26.3-3.26.29.2294.jar",
+    "src": "https://cdn.modrinth.com/data/TyCTlI4b/versions/Hcv9im6q/sophisticatedbackpacks-26.3-3.26.29.2294.jar",
+    "size": 1408320,
+    "md5": "5d3aff4bd4dce2d332dce9d20aa2ec85",
+    "sha256": "fcaafa92564f786513d7ab34f418ecf9a48c2b4988d921396ae5c722aeb8dffc"
   },
   {
     "name": "sophisticated-core",
@@ -1032,12 +1032,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "sophisticatedcore-26.3-1.5.43.2503.jar",
-    "encoded": "sophisticatedcore-26.3-1.5.43.2503.jar",
-    "src": "https://cdn.modrinth.com/data/nmoqTijg/versions/ujUKkne2/sophisticatedcore-26.3-1.5.43.2503.jar",
-    "size": 1877311,
-    "md5": "55bd0efd723591725a1887bdddb14391",
-    "sha256": "0f979d195b7b3677aae83d8c5b2d7ed7e6b19b1cc725abb84aad4bdef8715f0a"
+    "filename": "sophisticatedcore-26.3-1.5.52.2542.jar",
+    "encoded": "sophisticatedcore-26.3-1.5.52.2542.jar",
+    "src": "https://cdn.modrinth.com/data/nmoqTijg/versions/FZLZkBSW/sophisticatedcore-26.3-1.5.52.2542.jar",
+    "size": 1954996,
+    "md5": "a612e1053be1f5aabf885e31b7b0c257",
+    "sha256": "9d8fbd7ed8dee94bd68a48c06d6aab4000c63fd3da9b6a9033b02e8a7bdde438"
   },
   {
     "name": "sophisticated-storage",
@@ -1045,12 +1045,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "sophisticatedstorage-26.3-1.5.135.2247.jar",
-    "encoded": "sophisticatedstorage-26.3-1.5.135.2247.jar",
-    "src": "https://cdn.modrinth.com/data/hMlaZH8f/versions/CJtW97v4/sophisticatedstorage-26.3-1.5.135.2247.jar",
-    "size": 2170880,
-    "md5": "1c878f375f128d45ac21823b5f4ec079",
-    "sha256": "f4cd8ed0496e74fdf3be0c36bf91b13b49044062a612101659e2272645d54158"
+    "filename": "sophisticatedstorage-26.3-1.5.143.2283.jar",
+    "encoded": "sophisticatedstorage-26.3-1.5.143.2283.jar",
+    "src": "https://cdn.modrinth.com/data/hMlaZH8f/versions/Eaqj37Ld/sophisticatedstorage-26.3-1.5.143.2283.jar",
+    "size": 2204906,
+    "md5": "ed524ed20762460cc4b8c8255a82588c",
+    "sha256": "ed9b22173b4b537544b4de1bfe53c34a1ef2c8e21bbd989d9d29c0756fec8b5c"
   },
   {
     "name": "spark",
@@ -1136,12 +1136,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "supermartijn642corelib-1.1.26d-neoforge-mc26.3.jar",
-    "encoded": "supermartijn642corelib-1.1.26d-neoforge-mc26.3.jar",
-    "src": "https://cdn.modrinth.com/data/rOUBggPv/versions/vAR7QKK7/supermartijn642corelib-1.1.26d-neoforge-mc26.3.jar",
-    "size": 622637,
-    "md5": "e12211e0ec2c30141cd711171eed98b3",
-    "sha256": "a70fe2d83f3cf890640fb0a6402890d62e8d1b9b3b0d1c199b3bbad21ca71700"
+    "filename": "supermartijn642corelib-1.1.29-neoforge-mc26.3.jar",
+    "encoded": "supermartijn642corelib-1.1.29-neoforge-mc26.3.jar",
+    "src": "https://cdn.modrinth.com/data/rOUBggPv/versions/Ctmo7lDm/supermartijn642corelib-1.1.29-neoforge-mc26.3.jar",
+    "size": 625338,
+    "md5": "2f554746790e9bb0fa1fd66133ec6d23",
+    "sha256": "79565f15e39e80c11cd7e4d8e4c3fef1ae4387d6369a0e941ecc810d073e9f7a"
   },
   {
     "name": "tectonic",
@@ -1214,12 +1214,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "trashcans-1.1.2a-neoforge-mc26.3.jar",
-    "encoded": "trashcans-1.1.2a-neoforge-mc26.3.jar",
-    "src": "https://cdn.modrinth.com/data/4QrnfueM/versions/yiqBCJrl/trashcans-1.1.2a-neoforge-mc26.3.jar",
-    "size": 214011,
-    "md5": "ee8a04d12f76ae9ef51455325f3e76e5",
-    "sha256": "96fd9c115b5e52cfb069a55363c9524a7862ffc5555ab93920810db5bff285ba"
+    "filename": "trashcans-1.1.3-neoforge-mc26.3.jar",
+    "encoded": "trashcans-1.1.3-neoforge-mc26.3.jar",
+    "src": "https://cdn.modrinth.com/data/4QrnfueM/versions/ZfVysfep/trashcans-1.1.3-neoforge-mc26.3.jar",
+    "size": 218199,
+    "md5": "d6957f9e4feca10ab6782a69e75a9772",
+    "sha256": "b399571829c1ead10e833089ab56d5b15fd316038daa331a4d9764b2e1259a77"
   },
   {
     "name": "veinminer",
@@ -1266,12 +1266,12 @@
     "side": "both",
     "required": true,
     "default": true,
-    "filename": "waystones-neoforge-26.3-26.3.0.1.jar",
-    "encoded": "waystones-neoforge-26.3-26.3.0.1.jar",
-    "src": "https://cdn.modrinth.com/data/LOpKHB2A/versions/LJsZudo0/waystones-neoforge-26.3-26.3.0.1.jar",
-    "size": 1179850,
-    "md5": "b8beea8b6b666eefedeb2737d1452dff",
-    "sha256": "24d3c0bd2fa5d22fbbdfa1352806fa13b77f2729c3a83ada80919d41149df94d"
+    "filename": "waystones-neoforge-26.3-26.3.0.4.jar",
+    "encoded": "waystones-neoforge-26.3-26.3.0.4.jar",
+    "src": "https://cdn.modrinth.com/data/LOpKHB2A/versions/D1XOenHL/waystones-neoforge-26.3-26.3.0.4.jar",
+    "size": 1226932,
+    "md5": "21ce1f3501ef17ccb4016e42f99bbaaa",
+    "sha256": "a5df3262d4e0849c1df27ce407c6bccc7b4bd13f6dc1dc6e29d89422f15620ab"
   },
   {
     "name": "wireless-chargers",
