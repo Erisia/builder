@@ -62,7 +62,7 @@ nodes:
         side: both
       - name: 'watershed'
         source: url
-        location: 'https://madoka.brage.info/upstream/incognito/watershed-26.3-0.0.1-a459c419.jar'
+        location: 'https://madoka.brage.info/upstream/incognito/watershed-26.3-0.0.1-997f2923.jar'
         filename: 'watershed-26.3-0.0.1.jar'
         side: both
       # jrddunbr's train mod (github.com/jrddunbr/trainmod, MIT; Baughn 1578495837133082725, 2026-12-04): auto-updated from
