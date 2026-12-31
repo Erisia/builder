@@ -1255,10 +1255,10 @@
     "default": true,
     "filename": "watershed-26.3-0.0.1.jar",
     "encoded": "watershed-26.3-0.0.1.jar",
-    "src": "https://madoka.brage.info/upstream/incognito/watershed-26.3-0.0.1-0c2f408d.jar",
-    "size": 1570003,
-    "md5": "ba6aadc3ff55c27c1236ab0ec7839240",
-    "sha256": "0c2f408d7f403b439c1166cf4b155705a970804000183119c946a9c44c61be8b"
+    "src": "https://madoka.brage.info/upstream/incognito/watershed-26.3-0.0.1-03a1d3a6.jar",
+    "size": 1570034,
+    "md5": "7dc202bfb53ef2950d6dc47f2dab06d1",
+    "sha256": "03a1d3a6f4dbff64021fdf35c15358d23304022a7050d74c0fd97fe00da48bf1"
   },
   {
     "name": "waystones",
