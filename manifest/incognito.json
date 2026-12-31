@@ -332,10 +332,10 @@
     "default": true,
     "filename": "eln-26.3-0.1.0-port.jar",
     "encoded": "eln-26.3-0.1.0-port.jar",
-    "src": "https://madoka.brage.info/upstream/incognito/eln-26.3-0.1.0-port-bbb201c0.jar",
-    "size": 31106730,
-    "md5": "2bbd54785ca430adb8642d7b6e3c8ce3",
-    "sha256": "bbb201c01fd5eeaecc12301af9229ff5d4ce496805b7c3d7c4bc41ec3201d815"
+    "src": "https://madoka.brage.info/upstream/incognito/eln-26.3-0.1.0-port-dae57723.jar",
+    "size": 31387460,
+    "md5": "fdbdbc56bf0e90594c1b4e015d6b2069",
+    "sha256": "dae57723bfa5158de61bfbc0d457e9e932b6c459b3f55cbf478daa73a06a8bcf"
   },
   {
     "name": "energized-power",
@@ -1086,10 +1086,10 @@
     "default": true,
     "filename": "stasisdelvers-26.3-0.1.0.jar",
     "encoded": "stasisdelvers-26.3-0.1.0.jar",
-    "src": "https://madoka.brage.info/upstream/incognito/stasisdelvers-26.3-0.1.0-49b3aee3.jar",
-    "size": 4745457,
-    "md5": "18ab7d6798d3b773019b399d4cfc2164",
-    "sha256": "49b3aee3ec2d0c18bf4404299b1e7e376f175838e15a215b11b750da1e68ef6e"
+    "src": "https://madoka.brage.info/upstream/incognito/stasisdelvers-26.3-0.1.0-78f2317c.jar",
+    "size": 4749089,
+    "md5": "aeaa2efefd4c346b9416ca0179fcb6ae",
+    "sha256": "78f2317cc43c595ab610592c07be8b4f95e115e735c61c1fe9353f67207c2913"
   },
   {
     "name": "storagedrawers",
@@ -1255,10 +1255,10 @@
     "default": true,
     "filename": "watershed-26.3-0.0.1.jar",
     "encoded": "watershed-26.3-0.0.1.jar",
-    "src": "https://madoka.brage.info/upstream/incognito/watershed-26.3-0.0.1-997f2923.jar",
-    "size": 1546186,
-    "md5": "257c7210fcf3a45781479e484e531bf1",
-    "sha256": "997f29232609f3e7541e006eb557b8c3c78c85da25516a6ed859c77c342b659c"
+    "src": "https://madoka.brage.info/upstream/incognito/watershed-26.3-0.0.1-69bb0d73.jar",
+    "size": 1546281,
+    "md5": "f2d8f262584c0630444e1602fd72ec7e",
+    "sha256": "69bb0d730ad276df3d48712c9f712c74b1c47e372a652c21f81281f2d90b4370"
   },
   {
     "name": "waystones",
