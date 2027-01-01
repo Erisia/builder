@@ -1203,10 +1203,10 @@
     "default": true,
     "filename": "trainmod.jar",
     "encoded": "trainmod.jar",
-    "src": "https://madoka.brage.info/upstream/incognito/trainmod-0.9.9-mc26.3-0608f80f.jar",
-    "size": 9646196,
-    "md5": "a9037005f0f617185dd9a46f3eafc262",
-    "sha256": "0608f80fd71574cfc7a9d6cd8907f1abf56459f6de19d5b6ac5484a1d3c40f80"
+    "src": "https://madoka.brage.info/upstream/incognito/trainmod-1.0.1-mc26.3-ea9804eb.jar",
+    "size": 9656194,
+    "md5": "ba7161bf50af6b87013809e865864eca",
+    "sha256": "ea9804eb373d0a07b608f9fe476549d0f3c6c6b5269ca6f86f36e8ca69920860"
   },
   {
     "name": "trash-cans",
